@@ -32,7 +32,7 @@ jobs:
       # Cortex-M: the official Arm GNU Toolchain (with newlib), cached by the action itself (Node 24).
       # Not from apt: Ubuntu wires the newlib headers in via update-alternatives in a postinst script,
       # which a cache restore does not run (string.h not found).
-      - uses: carlosperate/arm-none-eabi-gcc-action@v1.9.1
+      - uses: carlosperate/arm-none-eabi-gcc-action@v1.14.1
         with:
           release: '13.2.Rel1'
 
